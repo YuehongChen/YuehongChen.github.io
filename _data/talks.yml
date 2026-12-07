@@ -4,7 +4,7 @@
 #                (an item becomes "past" the day after `end`). For month-only entries use the
 #                first and last day of the month.
 #   when       : the date text shown on the page
-#   type       : conference | workshop | seminar | talk | visit
+#   type       : conference | workshop | mini-workshop | seminar | talk | visit
 #   event      : name of the meeting or host institution
 #   location   : city, country
 #   note       : optional, shown after the event (e.g. awards)
@@ -40,10 +40,10 @@
   event: "Sun–Earth Connection through Stellar Analogs"
   location: University of Graz, Austria
 
-- start: 2026-11-18
-  end: 2026-11-20
-  when: Nov 18–20, 2026
-  type: visit
+- start: 2026-11-19
+  end: 2026-11-19
+  when: Nov 19, 2026
+  type: seminar
   event: Konkoly Observatory
   location: Budapest, Hungary
 
@@ -54,6 +54,20 @@
   event: "IAU Symposium 410: New Look at Solar and Stellar Coronae"
   location: Shenzhen, China
   url: https://www.shenzhen-astronomy.org.cn/iaus410.html
+
+- start: 2026-12-08
+  end: 2026-12-08
+  when: Dec 8, 2026
+  type: talk
+  event: Peking University
+  location: Beijing, China
+
+- start: 2026-12-10
+  end: 2026-12-11
+  when: Dec 10–11, 2026
+  type: mini-workshop
+  event: "Beyond the Sun: Stellar Eruptions and Planetary Environments"
+  location: Nanjing University, Nanjing, China
 
 # ---- Seminars ----
 - start: 2026-09-01
