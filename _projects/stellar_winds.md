@@ -24,3 +24,5 @@ category: work
 <div class="caption">
     Stellar winds. From up to bottom, stars rotate faster. The left shows each star at its activity minimum, while the right shows it at activity maximum. Rotation rate (Ω), rotation period (P), and surface magnetic field strength (B) are annotated in each panel. Image credit: <a href="https://doi.org/10.3847/1538-4357/aeab7e">Chen et al. (2026, ApJ)</a>.
 </div>
+
+**A little bonus:** An adapted version of the image above landed a spot in AIP's 2027 calendar!
